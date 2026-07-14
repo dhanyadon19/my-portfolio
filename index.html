@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Alex Morgan</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-title">Alex Morgan</h1>
+        <p class="hero-subtitle">Frontend Developer crafting thoughtful digital experiences</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true"></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a frontend developer based in San Francisco with 4 years of experience
+              building responsive, accessible web applications. I care about clean code,
+              performance, and interfaces that feel effortless to use.
+            </p>
+            <p>
+              When I'm not coding, you'll find me hiking local trails, experimenting with
+              film photography, or contributing to open-source design systems.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">24</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">12</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">&#60;/&#62;</div>
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript, React, TypeScript, Vue</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">&#9881;</div>
+            <h3>Tools</h3>
+            <p>Git, Webpack, Vite, Figma, VS Code, npm</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">&#9733;</div>
+            <h3>Practices</h3>
+            <p>Responsive Design, Accessibility, Performance, Testing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image project-image-1"></div>
+            <div class="project-content">
+              <h3>TaskFlow</h3>
+              <p>A minimalist task management app with drag-and-drop boards and real-time sync.</p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Socket.io</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image project-image-2"></div>
+            <div class="project-content">
+              <h3>WeatherLens</h3>
+              <p>Beautiful weather dashboard with animated forecasts and location search.</p>
+              <div class="project-tags">
+                <span>Vue</span>
+                <span>API</span>
+                <span>Chart.js</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image project-image-3"></div>
+            <div class="project-content">
+              <h3>DevNotes</h3>
+              <p>A markdown note-taking app for developers with syntax highlighting.</p>
+              <div class="project-tags">
+                <span>TypeScript</span>
+                <span>Electron</span>
+                <span>SQLite</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-content">
+          <p class="contact-text">
+            I'm currently open to freelance projects and full-time opportunities.
+            Let's build something great together.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:alex.morgan@email.com" class="contact-link">
+              <span class="contact-label">Email</span>
+              alex.morgan@email.com
+            </a>
+            <a href="https://github.com" class="contact-link" target="_blank" rel="noopener">
+              <span class="contact-label">GitHub</span>
+              github.com/alexmorgan
+            </a>
+            <a href="https://linkedin.com" class="contact-link" target="_blank" rel="noopener">
+              <span class="contact-label">LinkedIn</span>
+              linkedin.com/in/alexmorgan
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Alex Morgan. Built with care.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
